@@ -148,7 +148,7 @@
 
 ***
 ![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
-##  4.1 Объект "окно ввода времени":
+##  4.1 Объект "окно ввода времени"
    
 `inputTime time1 Во#сколько#включить? Таймеры 20-30-00 1`
 
@@ -180,7 +180,7 @@
 
 ***
 ![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
-##  5.1 Объект "окно ввода цифры":
+##  5.1 Объект "окно ввода цифры"
 
 `inputDigit digit1 Через#сколько#секунд#выключить? Таймеры 5 2`
 
@@ -212,6 +212,31 @@
 `timerStart 1 digit1 sec`   
 `end`   
 
+***
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
+##  6.1 Объект "dallas" (сенсор температуры ds18b20)
 
+`dallas 2 Водонагреватель,#t°C Датчики any-data 1`
+
+**dallas** это объект чтения датчика температуры     
+**2** пин датчика температуры     
+**Водонагреватель,#t°C** это название виджета в приложении   
+**Датчики**  название вкладки в приложении   
+**any-data** или **progress-round** или **progress-line** три разных варианта виджета отображения   
+**1**  это уникальный номер и номер сортировки. Этот номер должен быть уникален для каждого объекта   
+
+##  6.2 Вызов событий объектом "dallas" 
+
+В сценариях dallas можно сравнивать с переменной окна ввода `digit1` (>,<,>=,<=,=):   
+
+`dallas > digit1`   
+`buttonSet 1 0`   
+`end`   
+
+Или можно сравнивать с постоянной цифрой (>,<,>=,<=,=):   
+
+`dallas > 60`   
+`buttonSet 1 0`   
+`end`   
 
 //========================================================================================    
