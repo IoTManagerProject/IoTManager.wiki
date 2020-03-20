@@ -307,3 +307,47 @@
 `buttonSet 1 0`   
 `end`   
     
+
+
+***
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
+##  9.1 Объект "dht" (Сенсоры DHT11, DHT22, DHT33, DHT44, AM2302, RHT03)
+
+ - для DHT11 
+
+dhtT DHT11 2 Температура#DHT,#t°C Датчики any-data 1
+dhtH DHT11 2 Влажность#DHT,#% Датчики any-data 2
+dhtComfort Степень#комфорта: Датчики 3
+dhtPerception Восприятие: Датчики 4
+dhtDewpoint Точка#росы: Датчики 5
+
+**dhtT** или **dhtH** температура или влажность    
+**DHT11** или **DHT22** чтение DHT11 или DHT22, DHT33, DHT44, AM2302, RHT03  соответственно
+**2** пин датчика   
+**Температура#DHT,#t°C** это название виджета в приложении   
+**Датчики**  название вкладки в приложении      
+**any-data** или **progress-round** или **progress-line** три разных варианта отображения виджета     
+**1**  это уникальный номер и номер сортировки. Этот номер должен быть уникален для каждого объекта     
+
+##  9.2 Вызов событий объектом "dhtT" или "dhtH"
+
+В сценариях "dhtT" или "dhtH" можно сравнивать с переменной окна ввода `digit1` (>,<,>=,<=,=):   
+
+`dhtT > digit1`   
+`buttonSet 1 0`   
+`end`   
+
+`dhtH > digit1`   
+`buttonSet 1 0`   
+`end`
+
+Или можно сравнивать с постоянной цифрой (>,<,>=,<=,=):   
+
+`dhtT > 50`   
+`buttonSet 1 0`   
+`end`   
+
+`dhtH < 40`   
+`buttonSet 1 0`   
+`end`  
+    
