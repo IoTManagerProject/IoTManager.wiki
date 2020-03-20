@@ -313,8 +313,6 @@
 ![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
 ##  9.1 Объект "dht" (Сенсоры DHT11, DHT22, DHT33, DHT44, AM2302, RHT03)
 
- - для DHT11 
-
 dhtT DHT11 2 Температура#DHT,#t°C Датчики any-data 1
 dhtH DHT11 2 Влажность#DHT,#% Датчики any-data 2
 dhtComfort Степень#комфорта: Датчики 3
@@ -350,4 +348,34 @@ dhtDewpoint Точка#росы: Датчики 5
 `dhtH < 40`   
 `buttonSet 1 0`   
 `end`  
+    
+
+***
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
+##  10.1 Объект "stepper" (Драйвер шагового двигателя A4988)
+
+stepper 1 12 4
+stepper 2 13 5
+
+**stepper** объект создающий шаговый двигатель     
+**1** номер шаговика
+**12** номер пина количества шагов    
+**4**  номер пина направления          
+
+##  10.2 управление объектом "stepper"  
+
+`stepperSet 1 200 1`
+
+**stepperSet** команда управления шаговиком   
+**1**  номер шаговика (можно создавать два)   
+**200**  количество шагов (если нужно поменять направление то пишите число с минусом)      
+**1**  задержка между шагами в милисекундах    
+
+`button1 = 1`
+`stepperSet 1 200 1`
+`end`
+`button1 = 0`
+`stepperSet 1 -200 1`
+`end`
+
     
