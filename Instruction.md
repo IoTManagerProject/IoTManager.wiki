@@ -14,7 +14,7 @@
 * * *
 
 
-
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
 ##  1.1 Объект "кнопока"
 
 (эти строки мы пишем в "конфигурации устройства")   
@@ -105,7 +105,7 @@
 `end`   
 
 ***
-
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
 ##  2.1 Объект "широтноимпульсная модуляция"
 
 `pwm 1 12 яркость освещение 1023 1`
@@ -127,7 +127,7 @@
 **"500"** значение которое установится после выполнения команды (от 0 до 1023)    
 
 ***
-
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
 ##  3.1 Объект "окно ввода времени":
    
 `inputTime time1 Во#сколько#включить? Таймеры 20-30-00 1`
@@ -160,7 +160,7 @@
 
 
 ***
-
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
 ##  4.1 Объект "окно ввода цифры":
 
 `inputDigit digit1 Через#сколько#секунд#выключить? Таймеры 5 2`
