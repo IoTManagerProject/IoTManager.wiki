@@ -18,9 +18,9 @@
 
 ###  2.  Для ESP8266 c 1 мб памяти (все сделать как на скриншотах)
 
-![]()
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/esp8266_1mb_1.png)
 
-![]()
+![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/esp8266_1mb_2.png)
 
 ***
 ![](https://github.com/DmitryBorisenko33/esp32-esp8266_iot-manager_modules_firmware/blob/master/pictures/1.png?raw=true)
