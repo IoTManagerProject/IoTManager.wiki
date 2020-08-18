@@ -1,0 +1,1 @@
+![](https://github.com/IoTManagerProject/IoTManager/blob/stable/doc/pictures/pic1.png)
