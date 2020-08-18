@@ -12,3 +12,7 @@
 Для того что бы создать новое подключение, нажмите на синий крест в правом нижнем углу экрана.
 
 ![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/002%20iot%20manager.jpeg)
+
+# Connection name 
+
+![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/003%20iot%20manager.jpeg)
