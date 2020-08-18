@@ -1,1 +1,1 @@
-![](https://github.com/IoTManagerProject/IoTManager/blob/stable/doc/pictures/pic1.png)
+![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/001%20iot%20manager.jpeg)
