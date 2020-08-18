@@ -10,7 +10,7 @@
 
 `{    `     
 `"widget": "anydata",    `      
-`"descr": "Anydata",    `       
+`"descr": "Наш новый виджет",    `       
 `"topic": "/prefix/termostat/temperature1",    `       
 `"after": "C",     `      
 `}`       
