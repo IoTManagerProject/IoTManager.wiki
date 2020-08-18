@@ -1,1 +1,8 @@
+### [IoT Manager для **Iphone**](https://apps.apple.com/ru/app/iot-manager/id1155934877)
+
+### [IoT Manager для **Android**](https://apps.apple.com/ru/app/iot-manager/id1155934877)
+
+
+После того как вы скачаете приложение необходимо перейти в меню в **MQTT Connections** и настроить подключение к брокеру. 
+
 ![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/001%20iot%20manager.jpeg)
