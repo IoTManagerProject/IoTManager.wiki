@@ -13,6 +13,11 @@
 
 ![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/002%20iot%20manager.jpeg)
 
-# Connection name 
+**Connection name** - название вашего соединения, может быть любым
 
-![](https://github.com/IoTManagerProject/IoTManager/blob/beta/doc/pictures/003%20iot%20manager.jpeg)
+**Protocol** - это тип соединения с брокером. 
+
+> _1. mqtt - Mqtt Over Tcp_ - это не защищенное соединение с брокером через tcp ip (поддерживается на android)      
+> _2. wss - Web Socket Secure_ - это защищенное соединение с брокером через Web Sockets (поддерживается на android и iphone)     
+
+
