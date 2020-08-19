@@ -9,8 +9,8 @@
 К примеру мы отправили такой текст:
 
 `{    `     
-`"widget": "anydata",    `
-`"page": "Датчики",`      
+`"widget": "anydata",    `     
+`"page": "Датчики",   `        
 `"descr": "Наш новый виджет",    `       
 `"topic": "/prefix/termostat/temperature1",    `       
 `"after": "C"     `      
