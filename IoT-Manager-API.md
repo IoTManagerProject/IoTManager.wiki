@@ -15,8 +15,10 @@
 `"order": "1",   `        
 `"descr": "Наш новый виджет",    `       
 `"topic": "/prefix/termostat/temperature1",    `       
-`"after": "C",     `         
-`"icon": "thermometr"`       
+`"after": "C",     `           
+`"icon": "thermometr",  `      
+`"color": "red", `       
+`"descrColor": "red"  `     
 `}`       
 
 В котором:
@@ -27,7 +29,9 @@
 * `"descr": "Наш новый виджет"` это название виджета в приложении    
 * `"topic": "/prefix/termostat/temperature1"` - это теперь топик данного виджета, **termostat** - имя устройства,  **temperature1** - уникальное имя данного конкретного виджета, в рамках одного устройства эти имена должны быть всегда разные    
 * `"after": "C"` это символ который появится после цифры, символ единиц измерения  
-* `"icon": "thermometr"` это тип отображаемой иконки. [Иконки, которые поддерживаются iot manager](https://ionicons.com/)    
+* `"icon": "thermometr"` это тип отображаемой иконки. [Иконки, которые поддерживаются iot manager](https://ionicons.com/)
+* `"color": "red" `  цвет надписи      
+*  `"descrColor": "red"  ` цвет названия виджета      
   
 
 
