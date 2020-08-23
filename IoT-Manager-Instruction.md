@@ -17,7 +17,7 @@
 
 **Protocol** - это тип соединения с брокером. 
 
-* mqtt - Mqtt Over Tcp_ - это не защищенное соединение с брокером через tcp ip (поддерживается на android)      
-* wss - Web Socket Secure_ - это защищенное соединение с брокером через Web Sockets (поддерживается на android и iphone)     
+* **mqtt - Mqtt Over Tcp** - это не защищенное соединение с брокером через tcp ip (поддерживается на android)      
+* **wss - Web Socket Secure** - это защищенное соединение с брокером через Web Sockets (поддерживается на android и iphone)     
 
 
