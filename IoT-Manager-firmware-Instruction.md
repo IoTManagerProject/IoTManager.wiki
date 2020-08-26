@@ -16,31 +16,3 @@
 
 
 
-|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|-------|
-| usonic-pr                 | usonic-pr    | fillgauge  | Сенсоры  | Уровень          | 1  |            | pin[14,15] | map[1,100,1,100] | c[0] |        |              |        |
-| usonic-cm                 | usonic-cm    | fillgauge  | Сенсоры  | Расстояние       | 2  |            | pin[14]    |                  |      |        |              |        |
-| analog-adc                | analog-adc   | any-data   | Сенсоры  | Аналоговый       | 3  |            | pin[2]     | map[1,100,1,100] |      |        |              |        |
-| dallas-temp               | dallas-temp  | any-data   | Сенсоры  | Температура      | 4  |            | pin[2]     |                  |      |        |              |        |
-| dht11-temp                | dht11-temp   | any-data   | Сенсоры  | Температура      | 5  |            | pin[2]     |                  |      |        |              |        |
-| dht11-hum                 | dht11-hum    | any-data   | Сенсоры  | Влажность        | 6  |            | pin[2]     |                  |      |        |              |        |
-| dht11-perc                | dht11-perc   | any-data   | Сенсоры  | Восприятие       | 7  |            | pin[2]     |                  |      |        |              |        |
-| dht11-com                 | dht11-com    | any-data   | Сенсоры  | Комфорт          | 8  |            | pin[2]     |                  |      |        |              |        |
-| dht11-dew                 | dht11-dew    | any-data   | Сенсоры  | Точка росы       | 9  |            | pin[2]     |                  |      |        |              |        |
-| bmp280-temp               | bmp280-temp  | any-data   | Сенсоры  | Температура      | 10 | addr[0x25] |            |                  |      |        |              |        |
-| bmp280-press              | bmp280-press | any-data   | Сенсоры  | Давление         | 11 | addr[0x25] |            |                  |      |        |              |        |
-| bme280-temp               | bme280-temp  | any-data   | Сенсоры  | Температура      | 12 | addr[0x25] |            |                  |      |        |              |        |
-| bme280-press              | bme280-press | any-data   | Сенсоры  | Давление         | 13 | addr[0x25] |            |                  |      |        |              |        |
-| bme280-hum                | bme280-hum   | any-data   | Сенсоры  | Влажность        | 14 | addr[0x25] |            |                  |      |        |              |        |
-| bme280-alt                | bme280-alt   | any-data   | Сенсоры  | Высота           | 15 | addr[0x25] |            |                  |      |        |              |        |
-| Кнопки                    |              |            |          |                  |    |            |            |                  |      |        |              |        |
-| button-out                | button-out   | toggle     | Кнопки   | Свет             | 1  |            | pin[12]    |                  |      | inv[0] | st[0]        |        |
-| button-in                 | button-in    | anydata    | Охрана   | Датчик.движения  | 2  |            | pin[2]     |                  |      |        | st[0]        | db[20] |
-| pwm-out                   | pwm-out      | range      | Ползунки | Яркость          | 3  |            | pin[13]    |                  |      |        |              |        |
-| Ввод                      |              |            |          |                  |    |            |            |                  |      |        |              |        |
-| input-digit               | input-digit  | inputDigit | Ввод     | Введите.значение | 1  |            |            |                  |      |        | st[60]       |        |
-| input-time                | input-time   | inputTime  | Ввод     | Введите.время    | 2  |            |            |                  |      |        | st[13-00-00] |        |
-| Вывод                     |              |            |          |                  |    |            |            |                  |      |        |              |        |
-| output-text               | text1        | anydata    | Вывод    | Текст            | 1  |            |            |                  |      |        | st[hello]    |        |
-| Исполнительные устройства |              |            |          |                  |    |            |            |                  |      |        |              |        |
-| servo                     | servo1       | range      | Сервы    |                  | 1  |            | pin[12]    | map[1,100,1,100] |      |        | st[90]       |        |
-|                           |              |            |          |                  |    |            |            |                  |      |        |              |        |
