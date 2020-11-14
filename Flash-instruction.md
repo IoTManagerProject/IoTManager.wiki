@@ -3,3 +3,6 @@
 
 ## 2. Запустите файл flash_download_tool.exe и нажмите developer mode
 ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/009%20flash.jpg?raw=true)
+
+## 3. Выберите ваш контроллер
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/010%20flash.jpg?raw=true)
