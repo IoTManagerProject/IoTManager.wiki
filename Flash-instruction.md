@@ -1,2 +1,2 @@
-1. Распакуйте архив с прошивкой 
+1. Распакуйте архив с прошивкой, который вы скачали [из последнего релиза](https://github.com/IoTManagerProject/IoTManager/releases).
 ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/008%20flash.jpg?raw=true)
