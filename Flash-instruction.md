@@ -6,3 +6,6 @@
 
 ## 3. Выберите ваш контроллер
 ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/010%20flash.jpg?raw=true)
+
+## 4. Выберите com port и нажмите кнопку START
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/011%20flash.jpg?raw=true)
