@@ -13,4 +13,4 @@
 
 * ### Использование в сценарии:
 
-> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018new.jpg?raw=true)
+> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
