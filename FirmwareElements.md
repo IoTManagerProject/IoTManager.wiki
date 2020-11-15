@@ -15,8 +15,10 @@
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
 
-`button-out-1 = 1` когда кнопка с ID **button-out-1** будет равна 1
-`button-out-2 1` включится кнопка **button-out-2**  
-`button-out-3 0` выключится кнопка **button-out-3**     
-`button-out-4 change` изменит свое состояние на противоположное **button-out-4** 
-`end`   
+| Влево  | По центру  | Вправо |
+
+`button-out-1 = 1` когда кнопка с ID **button-out-1** будет равна 1  
+`button-out-2 1` включится кнопка **button-out-2**    
+`button-out-3 0` выключится кнопка **button-out-3**       
+`button-out-4 change` изменит свое состояние на противоположное **button-out-4**    
+`end`    
