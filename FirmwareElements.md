@@ -16,7 +16,6 @@
 * ### Использование в сценарии:
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
-
 | Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
 |  **button-out-1 = 1**      |   Если кнопка **button-out-1** будет равна 1                   | 
@@ -41,11 +40,10 @@
 
 * ### Использование в сценарии:
 
-> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)    
-
+>  ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)    
 | Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
-|  **pwm-out-1 > 500**      |   Если кнопка **pwm-out-1** будет больше 500 (=,>,<,>=,<=)      | 
-|  pwm-out-2 200            |   то установить **pwm-out-2** в значение 200                    | 
+|  **pwm-out-1 > 500**       |   Если кнопка **pwm-out-1** будет больше 500 (=,>,<,>=,<=)     | 
+|  pwm-out-2 200             |   то установить **pwm-out-2** в значение 200                   | 
 |  **end**                   |   конец первого блока сценария                                 |  
 
