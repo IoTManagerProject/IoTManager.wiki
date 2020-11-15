@@ -15,7 +15,6 @@
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
 
-| Таблицы       | Это                | Круто |
 | ------------- |:------------------:| -----:|
 | столбец 3     | выровнен вправо    | $1600 |
 | столбец 2     | выровнен по центру |   $12 |
