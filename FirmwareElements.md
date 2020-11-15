@@ -15,7 +15,7 @@
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
 
-| Таблицы                    | Это                                                            | 
+| Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
 |  **button-out-1 = 1**      |   Если кнопка **button-out-1** будет равна 1                   | 
 |  button-out-2 1            |   то включить кнопку **button-out-2**                          | 
