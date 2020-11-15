@@ -1,6 +1,6 @@
 
 ***
-
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/017.jpg?raw=true)
 ## 1.Кнопка управляющая пином
 
 Это кнопка которая включает и выключает заданный пин esp.
