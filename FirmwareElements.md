@@ -31,7 +31,7 @@
 
 * ### Описание:
 
-> Ползунок в приложении задающий сигнал ШИМ на заданном пине.
+> Ползунок в приложении задающий сигнал ШИМ на заданном пине.    
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/019.jpg?raw=true)
 
