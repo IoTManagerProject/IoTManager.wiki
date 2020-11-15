@@ -32,15 +32,15 @@
 
 Ползунок в приложении задающий сигнал ШИМ на заданном пине.      
 
-![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/019.jpg?raw=true)   
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/019.jpg?raw=true)
 
 * ### Параметры:   
 
-`pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)   
+`pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
 
 * ### Использование в сценарии:   
 
-![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)     
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)
   
 | Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
