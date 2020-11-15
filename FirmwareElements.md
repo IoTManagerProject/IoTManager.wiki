@@ -3,15 +3,15 @@
 
 * ### Описание:
 
-> Это кнопка которая включает и выключает заданный пин esp.
+ Это кнопка которая включает и выключает заданный пин esp.
 
-> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/017.jpg?raw=true)
+ ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/017.jpg?raw=true)
 
 * ### Параметры:
 
-> `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
+ `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
 
-> `inv[1]` включить инверсию кнопки
+ `inv[1]` включить инверсию кнопки
 
 * ### Использование в сценарии:
 
@@ -30,17 +30,18 @@
 
 * ### Описание:
 
-> Ползунок в приложении задающий сигнал ШИМ на заданном пине.    
+ Ползунок в приложении задающий сигнал ШИМ на заданном пине.    
 
-> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/019.jpg?raw=true)
+ ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/019.jpg?raw=true)
 
 * ### Параметры:
 
-> `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
+ `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
 
 * ### Использование в сценарии:
 
->  ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)    
+  ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)  
+  
 | Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
 |  **pwm-out-1 > 500**       |   Если кнопка **pwm-out-1** будет больше 500 (=,>,<,>=,<=)     | 
