@@ -41,7 +41,7 @@
 
 * ### Использование в сценарии:
 
-> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)
+> ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/020.jpg?raw=true)    
 
 | Сценарий                   | Описание                                                       | 
 | -------------------------- | -------------------------------------------------------------- | 
