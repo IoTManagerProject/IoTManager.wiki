@@ -1,14 +1,14 @@
 ***
 # 1.Кнопка управляющая пином
 
-![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/017.jpg?raw=true)
-
 Это кнопка которая включает и выключает заданный пин esp.
 
-> ### Параметры:
+![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/017.jpg?raw=true)
 
-* `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
+### Параметры:
 
-> ### Использование в сценарии:
+> * `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
+
+### Использование в сценарии:
 
 ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
