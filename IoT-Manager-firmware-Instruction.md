@@ -1,8 +1,8 @@
 Эта инструкция актуальна для версии 2.4.0 и выше 
 
-### 1. [Как прошить esp прошивкой IoT Manager](https://github.com/IoTManagerProject/IoTManager/wiki/Flash-instruction)
+### [1. Как прошить esp прошивкой IoT Manager](https://github.com/IoTManagerProject/IoTManager/wiki/Flash-instruction)
 
-### 2. [Подключение esp к wifi](https://github.com/IoTManagerProject/IoTManager/wiki/WiFi)
+### [2. Подключение esp к wifi](https://github.com/IoTManagerProject/IoTManager/wiki/WiFi)
 
 ### 3. Подключение esp к MQTT брокеру
 
