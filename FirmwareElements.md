@@ -11,6 +11,8 @@
 
 > `pin[12]` номер пина (gpio). Нумерация пинов на плате wemos не совпадает. Нумерацию смотрите [здесь](https://arduinoplus.ru/wp-content/uploads/2018/03/d1-mini.jpg)
 
+> `inv[1]` включить инверсию кнопки
+
 * ### Использование в сценарии:
 
 > ![](https://github.com/IoTManagerProject/IoTManager/blob/LastStableVersion/doc/pictures/018.jpg?raw=true)
